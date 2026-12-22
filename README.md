@@ -1,4 +1,3 @@
-# aws-security-portfolio
 # AWS Cloud Security Portfolio
 
 Hands-on cloud security labs demonstrating AWS account hardening, least-privilege IAM, audit logging, and secure static hosting. All sensitive identifiers (AWS Account IDs, ARNs, emails) have been redacted from screenshots.
