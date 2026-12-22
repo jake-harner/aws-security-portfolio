@@ -15,10 +15,10 @@ Hands-on cloud security labs demonstrating AWS account hardening, least-privileg
 
 ### Proof of Work
 **1. IAM User with Virtual MFA Enabled (Zero Access Keys)**  
-![IAM MFA Enabled](01-iam-cloudtrail-lab/screenshots/01-iam-mfa-enabled.jpg)
+![IAM MFA Enabled](01-iam-cloudtrail-lab/screenshots/01-iam-mfa-enabled-edit.jpg)
 
 **2. CloudTrail Event History Logging**  
-![CloudTrail Events](01-iam-cloudtrail-lab/screenshots/02-cloudtrail-events.jpg)
+![CloudTrail Events](01-iam-cloudtrail-lab/screenshots/02-cloudtrail-events-edit.jpg)
 
 ---
 
