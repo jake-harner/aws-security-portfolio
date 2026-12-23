@@ -29,3 +29,13 @@ Hands-on cloud security labs demonstrating AWS account hardening, least-privileg
 ## Lab 3: CloudWatch Alarms & SNS Email Alerting
 **Status:** Planned  
 - Planned: Configure automated monitoring alarms routed to an Amazon SNS email subscription.
+
+## Lab 4: IAM Policy Auditing & Remediation (Cloudsplaining)
+**Status:** In Progress  
+- [ ] Scan an overprivileged IAM policy JSON using **Cloudsplaining** to flag wildcards, privilege escalation, and credential exposure.
+- [ ] Remediate the policy to least privilege and verify a clean passing scan.
+
+## Lab 5: Infrastructure as Code (Terraform + Checkov)
+**Status:** Planned  
+- [ ] Automate a private, encrypted S3 bucket deployment using Terraform (`main.tf`).
+- [ ] Scan the Terraform code with **Checkov**, fix any flagged misconfigurations, and verify it passes.
